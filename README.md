@@ -107,16 +107,21 @@ I'm a software engineer who enjoys the whole stack - shaping an interface people
 
 ## GitHub Stats
 
+<div align="center">
+
 <!--
-  These cards render via the public github-readme-stats instance, which is
-  heavily rate-limited and intermittently returns 503 (cards show as broken
-  images when that happens). To make them permanent, deploy your own copy:
+  DISABLED: stats + top-languages cards.
+
+  These render via the shared public github-readme-stats instance, which is
+  heavily rate-limited and was returning 503 on every request as of July 2026,
+  so they showed up as broken images. The streak card below uses a different
+  service and works fine.
+
+  To switch them back on, deploy your own instance, then delete this comment's
+  opening line and its closing marker so the two <picture> blocks go live:
     1. Fork https://github.com/anuraghazra/github-readme-stats
     2. Import the fork at https://vercel.com/new (no config needed)
-    3. Replace every "github-readme-stats.vercel.app" below with your domain
--->
-
-<div align="center">
+    3. Replace "github-readme-stats.vercel.app" below with your Vercel domain
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ShahDev007&show_icons=true&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" />
@@ -128,8 +133,7 @@ I'm a software engineer who enjoys the whole stack - shaping an interface people
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ShahDev007&layout=compact&hide_border=true&bg_color=00000000&title_color=1F6FEB&text_color=404040" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShahDev007&layout=compact&hide_border=true&bg_color=00000000&title_color=1F6FEB&text_color=404040" alt="Top languages" />
 </picture>
-
-<br />
+-->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ShahDev007&hide_border=true&background=00000000&ring=58A6FF&fire=8957E6&currStreakLabel=58A6FF&stroke=58A6FF&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" />
